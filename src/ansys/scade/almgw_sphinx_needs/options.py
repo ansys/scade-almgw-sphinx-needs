@@ -20,7 +20,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-"""Options of the sphinx-needs ALMW connector."""
+"""Options of the sphinx-needs ALMGW connector."""
 
 from pathlib import Path
 

@@ -21,7 +21,7 @@
 # SOFTWARE.
 
 """
-Registers the ALM GAteway sphinx-needs connector registry files (SRG).
+Registers the ALM Gateway sphinx-needs connector registry files (SRG).
 
 Refer to the :ref:`installation <install-user-mode>` steps for more information.
 
@@ -58,7 +58,7 @@ def register() -> Tuple[int, str]:
 
 
 def main():
-    """Implement the ``ansys.scade.almgw_sphinx_needs.register`` packages's project script."""
+    """Implement the ``ansys.scade.almgw_sphinx_needs.register`` package's project script."""
     code, message = register()
     if message:
         print(message, file=sys.stderr if code else sys.stdout)

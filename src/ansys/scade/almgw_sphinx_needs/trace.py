@@ -40,7 +40,7 @@ from ansys.scade.pyalmgw.utils import read_json
 
 class TraceDocument:
     """
-    Tracability links file.
+    Traceability links file.
 
     * Updated on export
     * Read on import
@@ -104,7 +104,7 @@ class TraceDocument:
             print('not adding link {0} to {1} ({2})'.format(oid, req, path))
 
     def remove(self, oid: str, req: str):
-        """Remove a tracrability link."""
+        """Remove a traceability link."""
         link = self.links.get(req + oid)
         if link is None:
             print('not removing link {0} to {1}'.format(oid, req))

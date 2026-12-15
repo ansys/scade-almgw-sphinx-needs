@@ -27,7 +27,7 @@ from pathlib import Path
 import shutil
 import webbrowser
 
-# shall modify sys.path to access SCACE APIs
+# shall modify sys.path to access SCADE APIs
 import ansys.scade.apitools  # noqa: F401
 
 # must be imported after apitools
@@ -132,7 +132,7 @@ class SphinxNeeds(Connector):
         """
         Update the traceability data and produce a downstream document.
 
-        This function updates the tracability data in a separate file.
+        This function updates the traceability data in a separate file.
 
         It produces the downstream when an export configuration
         file is specified in the project.
@@ -284,7 +284,7 @@ class SphinxNeeds(Connector):
 
 
 def main():
-    """Implement the ``ansys.scade.almgw_sphinx_needs:main`` packages's project script."""
+    """Implement the ``ansys.scade.almgw_sphinx_needs:main`` package's project script."""
     proxy = SphinxNeeds()
     return proxy.main()
 
