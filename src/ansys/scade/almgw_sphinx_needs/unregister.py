@@ -21,7 +21,7 @@
 # SOFTWARE.
 
 """
-Unregisters the ALM GAteway sphinx-needs connector registry files (SRG).
+Unregisters the ALM Gateway sphinx-needs connector registry files (SRG).
 
 Refer to the :ref:`installation <install-user-mode>` steps for more information.
 
@@ -54,7 +54,7 @@ def unregister() -> Tuple[int, str]:
 
 
 def main():
-    """Implement the ``ansys.scade.almgw_sphinx_needs.unregister`` packages's project script."""
+    """Implement the ``ansys.scade.almgw_sphinx_needs.unregister`` package's project script."""
     code, message = unregister()
     if message:
         print(message, file=sys.stderr if code else sys.stdout)

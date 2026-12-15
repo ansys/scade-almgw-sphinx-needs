@@ -53,7 +53,7 @@ Command line utility to setup a project for the connector.
 
 from argparse import ArgumentParser, Namespace
 
-# shall modify sys.path to access SCACE APIs
+# shall modify sys.path to access SCADE APIs
 from ansys.scade.apitools import declare_project
 
 # isort: split
@@ -108,7 +108,7 @@ def setup(project: Project, options: Namespace) -> int:
 
 
 def main() -> int:
-    """Implement the ``ansys.scade.almgw_sphinx_needs.setup:main`` packages's project script."""
+    """Implement the ``ansys.scade.almgw_sphinx_needs.setup:main`` package's project script."""
     parser = ArgumentParser()
     parser.add_argument(
         '-p', '--project', metavar='<project>', help='Ansys SCADE project (ETP)', default=''
